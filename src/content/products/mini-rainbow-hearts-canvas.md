@@ -4,7 +4,7 @@ title: Mini Rainbow & Hearts Canvas
 category: canvas
 themes:
   - misc
-status: available
+status: sold
 hidden: false
 featured: false
 collection: mini-canvases
@@ -13,6 +13,7 @@ multi_frame: false
 palette_variants: []
 frame_options: []
 price: 20
+sale_price: null
 lead_time: null
 images:
   main: ../../../images/P049/main.jpg
