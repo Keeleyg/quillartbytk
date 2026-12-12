@@ -5,7 +5,7 @@ category: framed
 themes:
   - misc
   - australiana
-status: order
+status: sold
 hidden: false
 featured: true
 collection: null
