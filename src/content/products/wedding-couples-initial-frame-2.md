@@ -7,7 +7,7 @@ themes:
   - flowers
   - names
 status: order
-hidden: true
+hidden: false
 featured: true
 collection: null
 commission_example: true
