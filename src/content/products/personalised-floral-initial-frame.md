@@ -7,7 +7,7 @@ themes:
   - names
 status: order
 hidden: false
-featured: true
+featured: false
 collection: null
 commission_example: true
 multi_frame: false
