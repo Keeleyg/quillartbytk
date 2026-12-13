@@ -14,7 +14,7 @@ commission_example: true
 multi_frame: false
 palette_variants: []
 frame_options: []
-price: 70
+price: 100
 sale_price: null
 lead_time: 2 weeks
 images:
@@ -28,3 +28,4 @@ confidence: high
 A unique hand made gift for the happy couple.
 Couple's initials entwined within a paper quilled heart. 
 Coloured embellishments to be chosen at time of order.
+Frame size 18x18cm
